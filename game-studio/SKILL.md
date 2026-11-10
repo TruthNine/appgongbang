@@ -20,11 +20,14 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 | 0 준비 | 프로젝트 값 채우기 | `/game-setup` | — |
 | 1 기획 | 기능 · 이벤트 기획서 | `/game-plan` | `/slime-plan` |
 | 1 기획 | 범위 점검 · 덜어내기 · 출시일 | `/game-cut` | 같음 |
+| 1 기획 | 광고 · 결제 수익 모델 | `/game-bm` | 같음 |
+| 1 기획 | 출시 뒤 볼 분석 이벤트 | `/game-analytics` | 같음 |
 | 2 제작 | 화면 방향(처음 · 전면 개편) | `/game-ui-style` | docs/UI-STYLE.md |
 | 2 제작 | 공용 부품 · 아이콘 시트 | `/game-ui-kit` | Tools/kit_cut.py |
 | 2 제작 | 화면을 시안대로 | `/game-ui` (안에서 `/game-ui-review`) | `/slime-ui` |
 | 2 제작 | 새 캐릭터 · 옷 · 적 | `/game-new-character` | `/slime-new-character` |
 | 2 제작 | 타격감 · 손맛 | `/game-feel` | 같음 |
+| 2 제작 | 대사 말투 점검 · 새 대사 | `/game-dialogue` | 같음 |
 | 3 검토 | 기능 하나 머지 전 | `/game-feature-review` | `/slime-feature-review` |
 | 3 검토 | 수치 · 경제 · 성장 | `/game-balance-check` | 같음 |
 | 3 검토 | 폰으로 해 본 메모 정리 | `/game-playtest-report` | 같음 |
@@ -32,15 +35,18 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 | 3 검토 | 폰 성능 · 메모리 · APK 용량 | `/game-perf` | 같음 |
 | 3 검토 | 버그 적기 · 모아서 우선순위 | `/game-bug` | 같음 |
 | 3 검토 | 고친 버그 테스트로 지키기 | `/game-regression` | 같음 |
+| 3 검토 | 처음 하는 사람의 첫 5분 | `/game-onboarding` | 같음 |
+| 3 검토 | 업데이트 뒤 세이브 호환 | `/game-save` | 같음 |
 | 4 출시 | 테스트 → 커밋 → 머지 | `/game-ship` | `/slime-ship` |
 | 4 출시 | 끝낸 작업 정리 | `/game-done` | `/slime-done` |
 | 4 출시 | 폰에 APK 설치 | `/game-apk` | `/slime-apk` |
 | 4 출시 | 스토어 출시 전 점검표 | `/game-launch` | 같음 |
 | 4 출시 | 업데이트 문구(패치 노트) | `/game-patch-notes` | 같음 |
 | 4 출시 | 다른 언어판 문구 · 번역표 | `/game-localize` | 같음 |
+| 4 출시 | 스토어 스크린숏 · 설명 문구 | `/game-store-assets` | 같음 |
 
 한 기능의 보통 순서: `plan` → 만들기(`ui` · `new-character` · `feel`) → `feature-review` → `ship` → `done` → `apk` → 폰으로 해 보고 `playtest-report`.
-가끔: 기능이 쌓이면 `cut`, 숫자가 이상하면 `balance-check`, 출시 전 · 큰 개편 뒤 `full-review`, 폰이 느리거나 뜨거우면 `perf`, 버그가 나오면 `bug` → 고친 뒤 `regression`, 스토어 올리기 전 `launch` · `patch-notes`, 해외판은 `localize`.
+가끔: 기능이 쌓이면 `cut`, 숫자가 이상하면 `balance-check`, 출시 전 · 큰 개편 뒤 `full-review`, 폰이 느리거나 뜨거우면 `perf`, 버그가 나오면 `bug` → 고친 뒤 `regression`, 스토어 올리기 전 `launch` · `store-assets` · `bm` · `analytics` · `patch-notes`, 세이브 구조를 바꿨으면 `save`, 대사를 늘렸으면 `dialogue`, 새로 온 사람이 떠나면 `onboarding`, 해외판은 `localize`.
 
 ## 3. 다음 하나 고르기
 1단계에서 본 것으로 고른다(위에서부터 먼저 맞는 것):
