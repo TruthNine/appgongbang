@@ -33,6 +33,7 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 | 3 검토 | 폰으로 해 본 메모 정리 | `/game-playtest-report` | 같음 |
 | 3 검토 | 게임 전체 여러 분야 | `/game-full-review` | `/slime-full-review` |
 | 3 검토 | 폰 성능 · 메모리 · APK 용량 | `/game-perf` | 같음 |
+| 3 검토 | 그림 압축 · 크기 · 해제 · 아틀라스 | `/game-image-opt` | 같음 |
 | 3 검토 | 버그 적기 · 모아서 우선순위 | `/game-bug` | 같음 |
 | 3 검토 | 고친 버그 테스트로 지키기 | `/game-regression` | 같음 |
 | 3 검토 | 처음 하는 사람의 첫 5분 | `/game-onboarding` | 같음 |
@@ -46,7 +47,7 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 | 4 출시 | 스토어 스크린숏 · 설명 문구 | `/game-store-assets` | 같음 |
 
 한 기능의 보통 순서: `plan` → 만들기(`ui` · `new-character` · `feel`) → `feature-review` → `ship` → `done` → `apk` → 폰으로 해 보고 `playtest-report`.
-가끔: 기능이 쌓이면 `cut`, 숫자가 이상하면 `balance-check`, 출시 전 · 큰 개편 뒤 `full-review`, 폰이 느리거나 뜨거우면 `perf`, 버그가 나오면 `bug` → 고친 뒤 `regression`, 스토어 올리기 전 `launch` · `store-assets` · `bm` · `analytics` · `patch-notes`, 세이브 구조를 바꿨으면 `save`, 대사를 늘렸으면 `dialogue`, 새로 온 사람이 떠나면 `onboarding`, 해외판은 `localize`.
+가끔: 기능이 쌓이면 `cut`, 숫자가 이상하면 `balance-check`, 출시 전 · 큰 개편 뒤 `full-review`, 폰이 느리거나 뜨거우면 `perf`, APK · 그림 메모리가 크면 `image-opt`, 버그가 나오면 `bug` → 고친 뒤 `regression`, 스토어 올리기 전 `launch` · `store-assets` · `bm` · `analytics` · `patch-notes`, 세이브 구조를 바꿨으면 `save`, 대사를 늘렸으면 `dialogue`, 새로 온 사람이 떠나면 `onboarding`, 해외판은 `localize`.
 
 ## 3. 다음 하나 고르기
 1단계에서 본 것으로 고른다(위에서부터 먼저 맞는 것):
