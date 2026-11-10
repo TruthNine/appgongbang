@@ -1,4 +1,4 @@
-# game-* 스킬 폴더마다 ~/.claude/skills, ~/.agents/skills에 정션을 만든다.
+﻿# game-* 스킬 폴더마다 ~/.claude/skills, ~/.agents/skills에 정션을 만든다.
 $repo = $PSScriptRoot
 foreach ($base in "$HOME\.claude\skills", "$HOME\.agents\skills") {
     New-Item -ItemType Directory -Force $base | Out-Null
