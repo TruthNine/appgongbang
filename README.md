@@ -1,0 +1,42 @@
+# game-skills
+
+여러 게임 프로젝트(gate-regression, slime-life 등)에서 같이 쓰는 Claude Code `game-*` 스킬 23개.
+입구는 `/game-studio` — 지금 단계를 보고 다음 스킬 하나를 골라 준다.
+
+## 스킬 목록 (단계별)
+
+| 단계 | 스킬 |
+|---|---|
+| 0 준비 | `game-setup` |
+| 1 기획 | `game-plan`, `game-cut` |
+| 2 제작 | `game-ui-style`, `game-ui-kit`, `game-ui`, `game-new-character`, `game-feel` |
+| 3 검토 | `game-feature-review`, `game-ui-review`, `game-balance-check`, `game-playtest-report`, `game-full-review`, `game-perf`, `game-bug`, `game-regression` |
+| 4 출시 | `game-ship`, `game-done`, `game-apk`, `game-launch`, `game-patch-notes`, `game-localize` |
+| 입구 | `game-studio` |
+
+## 설치 (새 PC)
+
+```powershell
+git clone https://github.com/Kwonkuhwan/game-skills.git D:\game-skills
+powershell -ExecutionPolicy Bypass -File D:\game-skills\install.ps1
+```
+
+`install.ps1`은 `~/.claude/skills/`와 `~/.agents/skills/`에 `game-*` 폴더마다 이 저장소를 가리키는 정션을 만든다. 같은 이름의 정션은 새로 바꾸고, 실제 폴더가 있으면 건드리지 않고 알린다.
+
+## 작업 규칙
+
+1. 고칠 때는 브랜치를 만든다: `git switch -c <작업이름>`
+2. 커밋 메시지는 한국어로.
+3. 합치기: `git switch master` → `git merge --no-ff <작업이름> -m "Merge: 한국어 제목"`
+4. `git push` 뒤 브랜치 삭제: `git branch -d <작업이름>`
+
+스킬 파일은 정션으로 바로 읽히므로 저장소에서 고치면 모든 프로젝트에 곧바로 반영된다.
+
+## 주의
+
+- `game-feel`은 `gamedev-skills/awesome-gamedev-agent-skills`에서 설치한 것을 고쳐 쓴다. `~/.agents/.skill-lock.json`에 그 출처로 적혀 있어, `skills update` 같은 명령을 돌리면 원본으로 덮일 수 있다. 업데이트 전에 커밋해 둘 것.
+
+## 출처
+
+- 새로 만든 10개(`game-balance-check`, `game-bug`, `game-cut`, `game-launch`, `game-localize`, `game-patch-notes`, `game-perf`, `game-playtest-report`, `game-regression`, `game-studio`)는 [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)(MIT)를 일부 참고했다.
+- `game-feel`: [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
