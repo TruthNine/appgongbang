@@ -16,12 +16,23 @@
 
 ## 설치 (새 PC)
 
+윈도:
+
 ```powershell
 git clone https://github.com/Kwonkuhwan/game-skills.git D:\game-skills
 powershell -ExecutionPolicy Bypass -File D:\game-skills\install.ps1
 ```
 
-`install.ps1`은 `~/.claude/skills/`와 `~/.agents/skills/`에 `game-*` 폴더마다 이 저장소를 가리키는 정션을 만든다. 같은 이름의 정션은 새로 바꾸고, 실제 폴더가 있으면 건드리지 않고 알린다.
+맥 · 리눅스:
+
+```bash
+git clone https://github.com/Kwonkuhwan/game-skills.git ~/game-skills
+bash ~/game-skills/install.sh
+```
+
+맥에서는 파이썬이 `python3`이다. 프로젝트마다 `game-project.md`의 「파이썬」 칸에 `python3`을 적으면 스킬이 그 명령을 쓴다. Unity 경로도 「테스트」 · 「빌드」 칸에 맥 경로(`/Applications/Unity/Hub/Editor/<버전>/Unity.app/Contents/MacOS/Unity`)로 적는다.
+
+`install.ps1`(윈도 정션) · `install.sh`(맥 · 리눅스 심볼릭 링크)는 `~/.claude/skills/`와 `~/.agents/skills/`에 `game-*` 폴더마다 이 저장소를 가리키는 링크를 만든다. 같은 이름의 링크는 새로 바꾸고, 실제 폴더가 있으면 건드리지 않고 알린다.
 
 ## 작업 규칙
 

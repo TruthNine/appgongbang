@@ -21,11 +21,12 @@
 - 빌드(릴리스): 미정
 - 앱 id: 미정
 - adb: adb   ← PATH에 없으면 전체 경로
+- 파이썬: python   ← 맥 · 리눅스는 보통 python3. 스킬 안 `python` 명령은 이 값으로 바꿔 쓴다
 - 기기: 없음   ← adb 기기 번호
 
-명령 예시(이 엔진 것만 남기고 지운다):
-- Unity 테스트: `"<Unity.exe>" -batchmode -nographics -projectPath <작업 폴더> -runTests -testPlatform EditMode -testResults Logs/edit.xml -logFile Logs/edit.log`
-- Unity 빌드: `"<Unity.exe>" -batchmode -nographics -quit -projectPath <작업 폴더> -buildTarget Android -executeMethod <빌드 메서드> -logFile Logs/build.log`
+명령 예시(이 엔진 것만 남기고 지운다). `<Unity>`는 윈도 `C:/Program Files/Unity/Hub/Editor/<버전>/Editor/Unity.exe`, 맥 `/Applications/Unity/Hub/Editor/<버전>/Unity.app/Contents/MacOS/Unity`:
+- Unity 테스트: `"<Unity>" -batchmode -nographics -projectPath <작업 폴더> -runTests -testPlatform EditMode -testResults Logs/edit.xml -logFile Logs/edit.log`
+- Unity 빌드: `"<Unity>" -batchmode -nographics -quit -projectPath <작업 폴더> -buildTarget Android -executeMethod <빌드 메서드> -logFile Logs/build.log`
 - Godot + GUT 테스트: `godot --headless -s addons/gut/gut_cmdln.gd -gdir=res://test -gexit`
 - Godot 빌드: `godot --headless --export-debug "<내보내기 이름>" <나올.apk>`
 
