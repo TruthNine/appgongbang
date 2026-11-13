@@ -1,6 +1,6 @@
 # game-skills
 
-여러 게임 프로젝트(gate-regression, slime-life 등)에서 같이 쓰는 Claude Code `game-*` 스킬 30개.
+여러 게임 프로젝트(gate-regression, slime-life 등)에서 같이 쓰는 Claude Code `game-*` 스킬 31개.
 입구는 `/game-studio` — 지금 단계를 보고 다음 스킬 하나를 골라 준다.
 
 ## 스킬 목록 (단계별)
@@ -10,7 +10,7 @@
 | 0 준비 | `game-setup` |
 | 1 기획 | `game-plan`, `game-cut`, `game-bm`, `game-analytics` |
 | 2 제작 | `game-ui-style`, `game-ui-kit`, `game-ui`, `game-new-character`, `game-feel`, `game-dialogue` |
-| 3 검토 | `game-feature-review`, `game-ui-review`, `game-balance-check`, `game-playtest-report`, `game-full-review`, `game-perf`, `game-image-opt`, `game-bug`, `game-regression`, `game-onboarding`, `game-save` |
+| 3 검토 | `game-feature-review`, `game-ui-review`, `game-balance-check`, `game-playtest-report`, `game-full-review`, `game-screen-review`, `game-perf`, `game-image-opt`, `game-bug`, `game-regression`, `game-onboarding`, `game-save` |
 | 4 출시 | `game-ship`, `game-done`, `game-apk`, `game-launch`, `game-patch-notes`, `game-localize`, `game-store-assets` |
 | 입구 | `game-studio` |
 
