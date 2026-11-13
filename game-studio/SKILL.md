@@ -32,6 +32,7 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 | 3 검토 | 수치 · 경제 · 성장 | `/game-balance-check` | 같음 |
 | 3 검토 | 폰으로 해 본 메모 정리 | `/game-playtest-report` | 같음 |
 | 3 검토 | 게임 전체 여러 분야 | `/game-full-review` | `/slime-full-review` |
+| 3 검토 | 실제 화면 구석구석 · 버튼 반응 | `/game-screen-review` | 같음 |
 | 3 검토 | 폰 성능 · 메모리 · APK 용량 | `/game-perf` | 같음 |
 | 3 검토 | 그림 압축 · 크기 · 해제 · 아틀라스 | `/game-image-opt` | 같음 |
 | 3 검토 | 버그 적기 · 모아서 우선순위 | `/game-bug` | 같음 |
