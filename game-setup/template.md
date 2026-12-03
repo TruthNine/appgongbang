@@ -12,7 +12,7 @@
 - 커밋 금지: 없음   ← 엔진이 늘 고치지만 올리면 안 되는 파일
 
 ## 명령
-- 엔진: <Unity 6000.x / Godot 4.x / ...>
+- 엔진: <Unity 6000.x / Godot 4.x / Unreal 5.x / ...>   ← Unity가 아니면 아래 「엔진 용어」 표대로 바꿔 읽는다
 - 테스트(부분): <한 기능만 돌리는 명령>
 - 테스트(전체): <머지 전에 돌리는 명령>
 - 결과 읽는 곳: <xml · 로그 경로>
@@ -29,6 +29,24 @@
 - Unity 빌드: `"<Unity>" -batchmode -nographics -quit -projectPath <작업 폴더> -buildTarget Android -executeMethod <빌드 메서드> -logFile Logs/build.log`
 - Godot + GUT 테스트: `godot --headless -s addons/gut/gut_cmdln.gd -gdir=res://test -gexit`
 - Godot 빌드: `godot --headless --export-debug "<내보내기 이름>" <나올.apk>`
+- Unreal 테스트: `"<UE>/Engine/Binaries/Win64/UnrealEditor-Cmd.exe" <작업 폴더>/<이름>.uproject -ExecCmds="Automation RunTests <필터>;Quit" -unattended -nullrhi -log`
+- Unreal 빌드: `"<UE>/Engine/Build/BatchFiles/RunUAT.bat" BuildCookRun -project=<작업 폴더>/<이름>.uproject -platform=Android -clientconfig=Development -build -cook -stage -package -archive -archivedirectory=<나올 폴더>` (맥은 `RunUAT.sh`)
+
+## 엔진 용어 (Unity가 아니면 남긴다)
+스킬 안내는 Unity 말로 적혀 있다. Unity가 아니면 아래 표대로 바꿔 읽는다. 이 엔진 열만 남기고, 「그 밖」이면 오른쪽 칸을 채운다.
+
+| 스킬에 적힌 말 (Unity) | Godot | Unreal |
+|---|---|---|
+| EditMode 테스트 | GUT 단위 테스트 | Automation Spec · 단위 테스트 |
+| PlayMode 테스트 | 씬을 띄우는 GUT 테스트 | Functional Test (맵) |
+| 프리팹 · 씬 | 씬 `.tscn` | 블루프린트 · 레벨 |
+| `Resources.Load` · Addressables | `load()` · `preload()` · `ResourceLoader` | 소프트 참조 · `AssetManager` 비동기 로드 |
+| `UnloadUnusedAssets` · `Destroy` | 참조 끊기 · `queue_free()` | 참조 끊기 · GC |
+| 그림 `.meta` 가져오기 설정 | `.import` 파일 | 텍스처 에셋 (Compression · LOD Group) |
+| TextMeshPro(TMP) 글자 | `Label` · `RichTextLabel` | UMG `TextBlock` |
+| Localization 패키지 | `TranslationServer` + `.csv` · `.po` | Localization Dashboard (`.po`) |
+| `PlayerPrefs` · 세이브 파일 | `ConfigFile` · `FileAccess` (`user://`) | `USaveGame` |
+| PlayerSettings (앱 id · 버전) | `export_presets.cfg` | Project Settings → Android |
 
 ## 문서
 - 기획서: docs/designs/
