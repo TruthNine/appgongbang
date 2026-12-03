@@ -42,15 +42,15 @@ Claude: 지금은 「3 검토」 단계예요. 커밋 안 한 기능이 있어�
 윈도 (PowerShell):
 
 ```powershell
-git clone https://github.com/Kwonkuhwan/game-skills.git $HOME\game-skills
+git clone https://github.com/TruthNine/appgongbang.git $HOME\game-skills
 powershell -ExecutionPolicy Bypass -File $HOME\game-skills\install.ps1
 ```
 
 맥 · 리눅스:
 
 ```bash
-git clone https://github.com/Kwonkuhwan/game-skills.git ~/game-skills
-bash ~/game-skills/install.sh
+git clone https://github.com/TruthNine/appgongbang.git ~/appgongbang
+bash ~/appgongbang/install.sh
 ```
 
 설치 스크립트는 `~/.claude/skills/`(와 `~/.agents/skills/`)에 `appgongbang-*` 폴더마다 이 저장소를 가리키는 링크를 만든다. 그래서 `git pull` 한 번이면 모든 프로젝트에 새 버전이 들어간다. 같은 이름의 **실제 폴더**가 이미 있으면 덮지 않고 알려 준다.
