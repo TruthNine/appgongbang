@@ -1,7 +1,15 @@
-# game-skills
+# 혼자 게임 공방
 
-여러 게임 프로젝트에서 같이 쓰는 Claude Code `game-*` 스킬 31개.
-입구는 `/game-studio` — 지금 단계를 보고 다음 스킬 하나를 골라 준다.
+혼자 모바일 게임을 만들어 스토어에 내는 사람을 위한 한국어 Claude Code 스킬 31개.
+기획 → 제작 → 검토 → 출시 → 운영까지, 입구 하나(`/game-studio`)와 설정 파일 하나(`game-project.md`)로 쓴다.
+
+- **한국어로 말하고 한국어로 답한다** — 「밸런스 봐줘」, 「폰에서 봐」처럼 말하면 된다.
+- **혼자 하는 사람 크기** — 역할 수십 개 대신, 지금 단계를 보고 다음 할 일 하나만 골라 준다.
+- **모바일 출시에 맞춤** — 폰 성능 · APK 용량 · 스토어 자료 · 확률 공개 · 청약철회 · App Store 거절 대응까지.
+- **실제로 출시하며 다듬었다** — 직접 Google Play · App Store에 낸 게임들에서 걸린 것을 규칙으로 남겼다.
+- **엔진을 가리지 않는다** — Unity 중심이지만 Godot · Unreal도 `game-project.md` 칸만 바꿔 쓴다.
+
+[Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)에서 일부 아이디어를 얻었다(`THIRD_PARTY_NOTICES.md`).
 
 ## 스킬 목록 (단계별)
 
