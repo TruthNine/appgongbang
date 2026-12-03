@@ -1,11 +1,11 @@
 ---
 name: game-playtest-report
-description: game-project.md가 있는 게임 프로젝트에서 플레이테스트 보고서 틀이 필요하거나, 플레이 메모(휴대폰 실기 테스트 포함)를 정리된 피드백으로 바꿀 때. /game-playtest-report [새로|메모 경로], "플레이 메모 정리해줘", "폰으로 해 봤는데". slime-life는 game-project.md 대신 CLAUDE.md · docs/를 읽는다.
+description: game-project.md가 있는 게임 프로젝트에서 플레이테스트 보고서 틀이 필요하거나, 플레이 메모(휴대폰 실기 테스트 포함)를 정리된 피드백으로 바꿀 때. /game-playtest-report [새로|메모 경로], "플레이 메모 정리해줘", "폰으로 해 봤는데".
 ---
 
 # 플레이테스트 보고서
 
-먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터(slime-life는 `CLAUDE.md`, `docs/designs/`를 대신 읽는다). 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어.
+먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어.
 
 ## 1. 방식 정하기
 - `새로`: 빈 틀을 보여 주고 끝낸다. 저장하지 않는다.
@@ -60,6 +60,6 @@ description: game-project.md가 있는 게임 프로젝트에서 플레이테스
 - **다듬을 것**(막지는 않는 불편) → `/game-cut`의 다듬을 목록
 
 ## 5. 저장
-`<플레이테스트 폴더>/<YYYY-MM-DD>-<테스터 또는 기기>.md`(slime-life는 `Review/playtests/`). 칸이 없거나 `미정`이면 문서 폴더에 이미 있는 리뷰 폴더 아래 `playtests/`(예: `기획/리뷰/playtests/`)를 추천안으로 물어 칸을 채운다. 같은 이름이 있으면 `-2`를 붙인다. 커밋하지 않는다. 우선 3개만 보여 주고 무엇부터 할지 묻는다.
+`<플레이테스트 폴더>/<YYYY-MM-DD>-<테스터 또는 기기>.md`. 칸이 없거나 `미정`이면 문서 폴더에 이미 있는 리뷰 폴더 아래 `playtests/`(예: `기획/리뷰/playtests/`)를 추천안으로 물어 칸을 채운다. 같은 이름이 있으면 `-2`를 붙인다. 커밋하지 않는다. 우선 3개만 보여 주고 무엇부터 할지 묻는다.
 
 참고: Claude-Code-Game-Studios(MIT)의 playtest-report를 바탕으로 다시 썼다.

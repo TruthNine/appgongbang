@@ -1,6 +1,6 @@
 ---
 name: game-ui-kit
-description: game-project.md가 있는 게임 프로젝트에서 공용 UI 부품 · 아이콘 · 버튼 그림이 필요하거나, 화면마다 모양이 제각각일 때, 시트를 잘라 넣을 때. /game-ui-kit, "UI 키트 만들어줘", "아이콘 뽑아줘". slime-life는 Tools/kit_cut.py · icon_cut.py를 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 공용 UI 부품 · 아이콘 · 버튼 그림이 필요하거나, 화면마다 모양이 제각각일 때, 시트를 잘라 넣을 때. /game-ui-kit, "UI 키트 만들어줘", "아이콘 뽑아줘".
 ---
 
 # 게임 UI 키트 · 아이콘

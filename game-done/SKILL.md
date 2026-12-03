@@ -1,6 +1,6 @@
 ---
 name: game-done
-description: game-project.md가 있는 게임 프로젝트에서 끝낸 작업을 정리할 때. /game-done, "완료 정리해줘". slime-life에서는 slime-done을 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 끝낸 작업을 정리할 때. /game-done, "완료 정리해줘".
 ---
 
 # 게임 완료 정리

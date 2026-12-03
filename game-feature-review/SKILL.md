@@ -1,6 +1,6 @@
 ---
 name: game-feature-review
-description: game-project.md가 있는 게임 프로젝트에서 기능 하나를 다 만들어 머지하기 전에. /game-feature-review, "이 기능 리뷰해줘". slime-life에서는 slime-feature-review를 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 기능 하나를 다 만들어 머지하기 전에. /game-feature-review, "이 기능 리뷰해줘".
 ---
 
 # 게임 기능 리뷰

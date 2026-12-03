@@ -1,11 +1,11 @@
 ---
 name: game-balance-check
-description: game-project.md가 있는 게임 프로젝트에서 수치 · 공식 · 데이터의 튀는 값, 깨진 성장 곡선, 사기 전략, 경제 불균형을 찾을 때. /game-balance-check [분야|파일], "밸런스 봐줘", "수치 이상한 데 없어?". slime-life는 game-project.md 대신 CLAUDE.md · docs/를 읽는다.
+description: game-project.md가 있는 게임 프로젝트에서 수치 · 공식 · 데이터의 튀는 값, 깨진 성장 곡선, 사기 전략, 경제 불균형을 찾을 때. /game-balance-check [분야|파일], "밸런스 봐줘", "수치 이상한 데 없어?".
 ---
 
 # 게임 밸런스 점검
 
-먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터(slime-life는 `CLAUDE.md`, `docs/designs/`, `docs/GACHA-DESIGN.md`를 대신 읽는다). 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. 수치를 고치지 않는다 — 찾고 보고만 한다.
+먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. 수치를 고치지 않는다 — 찾고 보고만 한다.
 
 ## 1. 분야 정하기
 인자로 정한다. 없으면 AskUserQuestion으로 묻는다.
@@ -52,7 +52,7 @@ description: game-project.md가 있는 게임 프로젝트에서 수치 · 공�
 
 ## 5. 마무리
 AskUserQuestion으로 묻는다: 가장 급한 것부터 고치기 / 보고서 저장 / 여기서 끝.
-- 저장: `<밸런스 점검 폴더>/<분야>-<YYYY-MM-DD>.md`(slime-life는 `Review/balance/`). 칸이 없거나 `미정`이면 문서 폴더에 이미 있는 리뷰 폴더 아래 `balance/`(예: `기획/리뷰/balance/`)를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
+- 저장: `<밸런스 점검 폴더>/<분야>-<YYYY-MM-DD>.md`. 칸이 없거나 `미정`이면 문서 폴더에 이미 있는 리뷰 폴더 아래 `balance/`(예: `기획/리뷰/balance/`)를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
 - 고치기: 기획서에 적힌 수치면 그 기획서도 같이 고쳐야 한다고 말하고, 고친 뒤 이 점검을 다시 돌린다. 고치는 작업은 평소 순서(`/game-plan` → 구현 → `/game-feature-review`)로.
 
 참고: Claude-Code-Game-Studios(MIT)의 balance-check를 바탕으로 다시 썼다.

@@ -1,6 +1,6 @@
 # game-skills
 
-여러 게임 프로젝트(gate-regression, slime-life 등)에서 같이 쓰는 Claude Code `game-*` 스킬 31개.
+여러 게임 프로젝트에서 같이 쓰는 Claude Code `game-*` 스킬 31개.
 입구는 `/game-studio` — 지금 단계를 보고 다음 스킬 하나를 골라 준다.
 
 ## 스킬 목록 (단계별)
@@ -51,3 +51,7 @@ bash ~/game-skills/install.sh
 
 - 새로 만든 10개(`game-balance-check`, `game-bug`, `game-cut`, `game-launch`, `game-localize`, `game-patch-notes`, `game-perf`, `game-playtest-report`, `game-regression`, `game-studio`)는 [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)(MIT)를 일부 참고했다.
 - `game-feel`: [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+
+## 라이선스
+
+MIT(`LICENSE`). 단 `game-feel`은 원본의 Apache-2.0(`game-feel/LICENSE`)을 따르며, 원본을 고쳐 썼다(한국어 트리거 · 안내 추가).

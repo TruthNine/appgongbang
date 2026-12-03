@@ -1,6 +1,6 @@
 ---
 name: game-ui-style
-description: game-project.md가 있는 게임 프로젝트에서 UI 방향이 아직 없거나 바꿀 때, "UI가 너무 단순해", "싸 보여", "디자인 방향 잡자", "UI 전면 개편", /game-ui-style. slime-life는 docs/UI-STYLE.md가 이미 기준이다.
+description: game-project.md가 있는 게임 프로젝트에서 UI 방향이 아직 없거나 바꿀 때, "UI가 너무 단순해", "싸 보여", "디자인 방향 잡자", "UI 전면 개편", /game-ui-style.
 ---
 
 # 게임 UI 방향 잡기

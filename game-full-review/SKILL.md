@@ -1,6 +1,6 @@
 ---
 name: game-full-review
-description: game-project.md가 있는 게임 프로젝트 전체를 여러 분야 리뷰어로 점검할 때. /game-full-review, "게임 전체 리뷰 돌려줘"라고 할 때만. slime-life에서는 slime-full-review를 쓴다.
+description: game-project.md가 있는 게임 프로젝트 전체를 여러 분야 리뷰어로 점검할 때. /game-full-review, "게임 전체 리뷰 돌려줘"라고 할 때만.
 disable-model-invocation: true
 ---
 

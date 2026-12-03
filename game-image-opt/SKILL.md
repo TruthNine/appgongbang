@@ -1,11 +1,11 @@
 ---
 name: game-image-opt
-description: game-project.md가 있는 게임 프로젝트에서 게임 그림(텍스처 · 스프라이트)을 최적화할 때 — 그림 목록 · 용량, 플랫폼별 가져오기 설정(Android ASTC 블록 · iOS 압축, 최대 크기, 밉맵, Read/Write, 필터, sRGB, 압축 빠진 그림), 실제 그려지는 크기보다 큰 상한, 로딩 · 해제 구조(Resources · Addressables · 직접 참조, 캐시, UnloadUnusedAssets), 아틀라스 후보, 빌드 용량(ABI별)에서 그림 비율. 점검 뒤 고른 것만 적용. /game-image-opt [점검|적용], "그림 최적화해줘", "텍스처 설정 봐줘", "APK에서 그림이 왜 커?", "ASTC 뭐로 해?". slime-life는 game-project.md 대신 CLAUDE.md · docs/를 읽는다.
+description: game-project.md가 있는 게임 프로젝트에서 게임 그림(텍스처 · 스프라이트)을 최적화할 때 — 그림 목록 · 용량, 플랫폼별 가져오기 설정(Android ASTC 블록 · iOS 압축, 최대 크기, 밉맵, Read/Write, 필터, sRGB, 압축 빠진 그림), 실제 그려지는 크기보다 큰 상한, 로딩 · 해제 구조(Resources · Addressables · 직접 참조, 캐시, UnloadUnusedAssets), 아틀라스 후보, 빌드 용량(ABI별)에서 그림 비율. 점검 뒤 고른 것만 적용. /game-image-opt [점검|적용], "그림 최적화해줘", "텍스처 설정 봐줘", "APK에서 그림이 왜 커?", "ASTC 뭐로 해?".
 ---
 
 # 게임 그림 최적화
 
-먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터(slime-life는 `CLAUDE.md`, `docs/`를 대신 읽는다). 「엔진」 · 「작업 폴더」 · 「빌드」 · 「앱 id」 · 「adb」 · 「전체 리뷰」 칸을 쓴다. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **1~6절은 읽기만 한다.** 그림 · 설정 · 코드를 바꾸는 것은 7절에서 사용자가 고른 것뿐.
+먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터. 「엔진」 · 「작업 폴더」 · 「빌드」 · 「앱 id」 · 「adb」 · 「전체 리뷰」 칸을 쓴다. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **1~6절은 읽기만 한다.** 그림 · 설정 · 코드를 바꾸는 것은 7절에서 사용자가 고른 것뿐.
 
 ## 1. 그림 목록
 - 「작업 폴더」 아래 그림 파일(`png` · `jpg` · `psd` · `tga` · `webp`)을 모두 센다. 패키지 · 플러그인 · `Library/`는 뺀다.
@@ -52,7 +52,7 @@ description: game-project.md가 있는 게임 프로젝트에서 게임 그림(�
 - 그림 비율: 빌드 로그(`Editor.log`의 Build Report, Textures 줄)가 있으면 그것, 없으면 `미측정`. 짐작으로 채우지 않는다.
 
 ## 7. 개선안 · 적용
-보고서를 `<전체 리뷰>/<YYYY-MM-DD>/그림최적화.md`에 쓴다(slime-life는 `Review/perf/<YYYY-MM-DD>-image.md`). 커밋하지 않는다.
+보고서를 `<전체 리뷰>/<YYYY-MM-DD>/그림최적화.md`에 쓴다. 커밋하지 않는다.
 ```
 # 그림 최적화 (<YYYY-MM-DD>)
 그림 <N>개 · 원본 <MB>   APK <MB>(그림 <MB · %> 또는 미측정)

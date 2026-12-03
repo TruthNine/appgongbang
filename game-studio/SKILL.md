@@ -12,45 +12,45 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 **작업 방식:** 작업은 항목마다 새 세션으로 나눈다. 각 세션은 자기 작업을 `/game-ship`으로 머지 · 푸시하고 자기 브랜치 · worktree와 남은 머지 브랜치까지 정리한 뒤 「정리 끝, 이 세션 삭제해도 됨」을 남긴다. 세션은 스스로 지울 수 없으니 그 세션을 연 부모 세션이 삭제한다.
 
 ## 1. 프로젝트 보기 (직접, 읽기만)
-- 저장소 루트의 `game-project.md`를 읽는다. 없으면 `/game-setup`을 권하고 끝낸다(slime-life는 아직 `slime-*` 스킬을 쓴다. 아래 표의 오른쪽 칸).
+- 저장소 루트의 `game-project.md`를 읽는다. 없으면 `/game-setup`을 권하고 끝낸다.
 - `git status -sb`, 최근 `git log --oneline -10`, 「현재 상태 문서」, 「기획서」 · 「플레이테스트」 · 「밸런스 점검」 폴더의 가장 새 파일 이름만 본다.
 
 ## 2. 단계 지도
 
-| 단계 | 할 일 | 스킬 | slime-life |
-|---|---|---|---|
-| 0 준비 | 프로젝트 값 채우기 | `/game-setup` | — |
-| 1 기획 | 기능 · 이벤트 기획서 | `/game-plan` | `/slime-plan` |
-| 1 기획 | 범위 점검 · 덜어내기 · 출시일 | `/game-cut` | 같음 |
-| 1 기획 | 광고 · 결제 수익 모델 | `/game-bm` | 같음 |
-| 1 기획 | 출시 뒤 볼 분석 이벤트 | `/game-analytics` | 같음 |
-| 2 제작 | 화면 방향(처음 · 전면 개편) | `/game-ui-style` | docs/UI-STYLE.md |
-| 2 제작 | 공용 부품 · 아이콘 시트 | `/game-ui-kit` | Tools/kit_cut.py |
-| 2 제작 | 화면을 시안대로 | `/game-ui` (안에서 `/game-ui-review`) | `/slime-ui` |
-| 2 제작 | 새 캐릭터 · 옷 · 적 | `/game-new-character` | `/slime-new-character` |
-| 2 제작 | 타격감 · 손맛 | `/game-feel` | 같음 |
-| 2 제작 | 대사 말투 점검 · 새 대사 | `/game-dialogue` | 같음 |
-| 3 검토 | 기능 하나 머지 전 | `/game-feature-review` | `/slime-feature-review` |
-| 3 검토 | 수치 · 경제 · 성장 | `/game-balance-check` | 같음 |
-| 3 검토 | 폰으로 해 본 메모 정리 | `/game-playtest-report` | 같음 |
-| 3 검토 | 게임 전체 여러 분야 | `/game-full-review` | `/slime-full-review` |
-| 3 검토 | 실제 화면 구석구석 · 버튼 반응 | `/game-screen-review` | 같음 |
-| 3 검토 | 폰 성능 · 메모리 · APK 용량 | `/game-perf` | 같음 |
-| 3 검토 | 그림 압축 · 크기 · 해제 · 아틀라스 | `/game-image-opt` | 같음 |
-| 3 검토 | 버그 적기 · 모아서 우선순위 | `/game-bug` | 같음 |
-| 3 검토 | 고친 버그 테스트로 지키기 | `/game-regression` | 같음 |
-| 3 검토 | 처음 하는 사람의 첫 5분 | `/game-onboarding` | 같음 |
-| 3 검토 | 업데이트 뒤 세이브 호환 | `/game-save` | 같음 |
-| 4 출시 | 테스트 → 커밋 → 머지 | `/game-ship` | `/slime-ship` |
-| 4 출시 | 끝낸 작업 정리 | `/game-done` | `/slime-done` |
-| 4 출시 | 폰에 APK 설치 | `/game-apk` | `/slime-apk` |
-| 4 출시 | 스토어 출시 전 점검표 | `/game-launch` | 같음 |
-| 4 출시 | 업데이트 문구(패치 노트) | `/game-patch-notes` | 같음 |
-| 4 출시 | 다른 언어판 문구 · 번역표 | `/game-localize` | 같음 |
-| 4 출시 | 스토어 스크린숏 · 설명 문구 | `/game-store-assets` | 같음 |
-| 4 출시 | 스토어 심사 거절 회신 · 고친 빌드 다시 제출 | `/game-launch` (아래 4절) | 같음 |
-| 5 운영 | 카페 · 커뮤니티 글(업데이트 소식 · 이벤트 · 답글) | `/game-patch-notes` + 아래 4절 | `/slime-cafe` |
-| 5 운영 | 환불 · 청약철회 · 결제 문의 | `/game-bm` (아래 4절) | `/slime-cafe` |
+| 단계 | 할 일 | 스킬 |
+|---|---|---|
+| 0 준비 | 프로젝트 값 채우기 | `/game-setup` |
+| 1 기획 | 기능 · 이벤트 기획서 | `/game-plan` |
+| 1 기획 | 범위 점검 · 덜어내기 · 출시일 | `/game-cut` |
+| 1 기획 | 광고 · 결제 수익 모델 | `/game-bm` |
+| 1 기획 | 출시 뒤 볼 분석 이벤트 | `/game-analytics` |
+| 2 제작 | 화면 방향(처음 · 전면 개편) | `/game-ui-style` |
+| 2 제작 | 공용 부품 · 아이콘 시트 | `/game-ui-kit` |
+| 2 제작 | 화면을 시안대로 | `/game-ui` (안에서 `/game-ui-review`) |
+| 2 제작 | 새 캐릭터 · 옷 · 적 | `/game-new-character` |
+| 2 제작 | 타격감 · 손맛 | `/game-feel` |
+| 2 제작 | 대사 말투 점검 · 새 대사 | `/game-dialogue` |
+| 3 검토 | 기능 하나 머지 전 | `/game-feature-review` |
+| 3 검토 | 수치 · 경제 · 성장 | `/game-balance-check` |
+| 3 검토 | 폰으로 해 본 메모 정리 | `/game-playtest-report` |
+| 3 검토 | 게임 전체 여러 분야 | `/game-full-review` |
+| 3 검토 | 실제 화면 구석구석 · 버튼 반응 | `/game-screen-review` |
+| 3 검토 | 폰 성능 · 메모리 · APK 용량 | `/game-perf` |
+| 3 검토 | 그림 압축 · 크기 · 해제 · 아틀라스 | `/game-image-opt` |
+| 3 검토 | 버그 적기 · 모아서 우선순위 | `/game-bug` |
+| 3 검토 | 고친 버그 테스트로 지키기 | `/game-regression` |
+| 3 검토 | 처음 하는 사람의 첫 5분 | `/game-onboarding` |
+| 3 검토 | 업데이트 뒤 세이브 호환 | `/game-save` |
+| 4 출시 | 테스트 → 커밋 → 머지 | `/game-ship` |
+| 4 출시 | 끝낸 작업 정리 | `/game-done` |
+| 4 출시 | 폰에 APK 설치 | `/game-apk` |
+| 4 출시 | 스토어 출시 전 점검표 | `/game-launch` |
+| 4 출시 | 업데이트 문구(패치 노트) | `/game-patch-notes` |
+| 4 출시 | 다른 언어판 문구 · 번역표 | `/game-localize` |
+| 4 출시 | 스토어 스크린숏 · 설명 문구 | `/game-store-assets` |
+| 4 출시 | 스토어 심사 거절 회신 · 고친 빌드 다시 제출 | `/game-launch` (아래 4절) |
+| 5 운영 | 카페 · 커뮤니티 글(업데이트 소식 · 이벤트 · 답글) | `/game-patch-notes` + 아래 4절 |
+| 5 운영 | 환불 · 청약철회 · 결제 문의 | `/game-bm` (아래 4절) |
 
 한 기능의 보통 순서: `plan` → 만들기(`ui` · `new-character` · `feel`) → `feature-review` → `ship` → `done` → `apk` → 폰으로 해 보고 `playtest-report`.
 가끔: 기능이 쌓이면 `cut`, 숫자가 이상하면 `balance-check`, 출시 전 · 큰 개편 뒤 `full-review`, 폰이 느리거나 뜨거우면 `perf`, APK · 그림 메모리가 크면 `image-opt`, 버그가 나오면 `bug` → 고친 뒤 `regression`, 스토어 올리기 전 `launch` · `store-assets` · `bm` · `analytics` · `patch-notes`, 세이브 구조를 바꿨으면 `save`, 대사를 늘렸으면 `dialogue`, 새로 온 사람이 떠나면 `onboarding`, 해외판은 `localize`.
@@ -75,4 +75,4 @@ description: 게임 프로젝트에서 지금 무엇을 할지 모르거나 스�
 - **Apple 3.1.1 거절**(`/game-launch`): ① iOS 앱 안 쿠폰 입력을 없앤다(무료 · 할인은 Apple 오퍼 코드) ② 눌러야 도는 「구매 복원」 버튼을 둔다(실행 때 자동 복원은 인정 안 됨). 회신은 영어로, 무엇을 없앴고 버튼이 어디 있는지(화면 경로 · 버튼 글자)를 적고, **고친 새 빌드를 골라 함께 다시 제출**한다. 웹 쿠폰이 iOS 계정에도 보상을 주면 다시 걸릴 수 있다고 사용자에게 알린다.
 - **청약철회 · 환불**(`/game-bm`): 한국은 결제 뒤 7일. 받기 전(우편함에 있는 동안)이면 전부, 받은 뒤엔 쓰지 않은 만큼만. 바로 지급되는 상품(패스 · 축제 · 월정액)은 **처음 사기 전에 「철회 불가」 동의를 한 번** 받고, 약관에도 같은 문장을 넣는다. 환불되면 서버가 주문을 회수 · 표시하고 클라는 받은 만큼 되돌린다(돌려받을 것이 없으면 0 아래로 빼지 않는다).
 - **카페 · 커뮤니티 글**: Claude는 네이버 카페에 못 들어간다. 글은 사용자가 캡처 · 복사로 가져오고, 쓴 글은 붙여 넣을 본문 상자로 준다. 업데이트 소식은 지난 버전 뒤 머지된 PR 중 **플레이어가 느끼는 것만** 「새로 · 바뀐 점 · 고친 점」, 한 플랫폼만 나왔으면 첫 줄에 그 스토어를 적는다. 그 빌드에 안 들어간 PR은 빼라고 알린다.
-- **덮는 화면 소리**: 전체 화면 페이지(둥지 · 상점 등)가 전투를 덮는 동안 전투 효과음을 끄되 배경 음악 · 팝업은 그대로 — 소리 호출을 한 곳(`Sfx` 같은 통로)으로 모아 끈다.
+- **덮는 화면 소리**: 전체 화면 페이지(상점 등)가 전투를 덮는 동안 전투 효과음을 끄되 배경 음악 · 팝업은 그대로 — 소리 호출을 한 곳(`Sfx` 같은 통로)으로 모아 끈다.

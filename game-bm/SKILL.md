@@ -1,11 +1,11 @@
 ---
 name: game-bm
-description: game-project.md가 있는 게임 프로젝트에서 수익 모델(광고 · 인앱 결제)을 정리 · 점검 · 개선하거나 출시 전 결제 · 광고 정책(확률 공개, 미성년자 결제, 광고 정책)을 볼 때. /game-bm [정리|점검|정책], "BM 봐줘", "광고 너무 많아?", "가격 괜찮아?", "과금 설계해줘", "출시 전에 결제 정책 확인". slime-life는 game-project.md 대신 CLAUDE.md · docs/를 읽는다.
+description: game-project.md가 있는 게임 프로젝트에서 수익 모델(광고 · 인앱 결제)을 정리 · 점검 · 개선하거나 출시 전 결제 · 광고 정책(확률 공개, 미성년자 결제, 광고 정책)을 볼 때. /game-bm [정리|점검|정책], "BM 봐줘", "광고 너무 많아?", "가격 괜찮아?", "과금 설계해줘", "출시 전에 결제 정책 확인".
 ---
 
 # 수익 모델 점검
 
-먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터(slime-life는 `CLAUDE.md`, `docs/designs/`, `docs/GACHA-DESIGN.md`를 대신 읽는다). 「게임 원칙」의 「과금」 · 「하지 않는 것」 · 「이미 결정해서 위반이 아닌 것」 · 「재미 기준」 · 「연령 등급」이 기준이다. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **설계 · 점검 · 안내만 한다 — 코드를 고치지 않고, 광고 · 결제 SDK를 붙이거나 스토어 콘솔을 만지지 않는다.** 연동이 필요하면 결제는 `unity:implement-in-app-purchases`, 광고는 `unity:levelplay-unity-integration`으로 넘기라고만 말한다.
+먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터. 「게임 원칙」의 「과금」 · 「하지 않는 것」 · 「이미 결정해서 위반이 아닌 것」 · 「재미 기준」 · 「연령 등급」이 기준이다. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **설계 · 점검 · 안내만 한다 — 코드를 고치지 않고, 광고 · 결제 SDK를 붙이거나 스토어 콘솔을 만지지 않는다.** 연동이 필요하면 결제는 `unity:implement-in-app-purchases`, 광고는 `unity:levelplay-unity-integration`으로 넘기라고만 말한다.
 
 ## 1. 범위 · 재료
 인자로 정한다(`정리`=2절만, `점검`=2~4절, `정책`=5절만). 없으면 2~5절 전부. 재료를 `있음` / `없음`으로 적고 짐작으로 채우지 않는다.
@@ -49,7 +49,6 @@ description: game-project.md가 있는 게임 프로젝트에서 수익 모델(�
 ## 출시 전 정책 | 항목 | 상태 | 할 일 |
 ## 판정 불가 — 다음에 볼 것
 ```
-- 저장: `<전체 리뷰>/<YYYY-MM-DD>/BM.md`(slime-life는 `Review/bm/<YYYY-MM-DD>.md`). 같은 이름이 있으면 `BM-2.md`. 칸이 없거나 `미정`이면 문서 폴더의 리뷰 폴더 아래 날짜 폴더를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
-- Top 3만 보여 주고 AskUserQuestion: 1순위 기획하기 / 여기서 끝. 기획은 `/game-plan`(slime-life는 `/slime-plan`) → 구현 → `/game-feature-review`, 실제 연동은 위 Unity 스킬로.
+- 저장: `<전체 리뷰>/<YYYY-MM-DD>/BM.md`. 같은 이름이 있으면 `BM-2.md`. 칸이 없거나 `미정`이면 문서 폴더의 리뷰 폴더 아래 날짜 폴더를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
+- Top 3만 보여 주고 AskUserQuestion: 1순위 기획하기 / 여기서 끝. 기획은 `/game-plan` → 구현 → `/game-feature-review`, 실제 연동은 위 Unity 스킬로.
 
-참고 사례: gate-regression `기획/리뷰/2026-11-10/BM·리텐션.md`(한 판 길이 · 광고 노출 어림, 상품 사다리, 우선순위 표).

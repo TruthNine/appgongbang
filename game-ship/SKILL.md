@@ -1,6 +1,6 @@
 ---
 name: game-ship
-description: game-project.md가 있는 게임 프로젝트에서 작업 단위가 끝나 머지까지 올릴 때. /game-ship, "머지해줘", "올려줘". slime-life에서는 slime-ship을 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 작업 단위가 끝나 머지까지 올릴 때. /game-ship, "머지해줘", "올려줘".
 ---
 
 # 게임 머지까지

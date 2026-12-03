@@ -1,6 +1,6 @@
 ---
 name: game-plan
-description: game-project.md가 있는 게임 프로젝트에서 새 기능 · 이벤트 · 밸런스 변경의 기획서를 쓸 때. /game-plan, "기획서 써줘", "기획해줘". slime-life에서는 slime-plan을 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 새 기능 · 이벤트 · 밸런스 변경의 기획서를 쓸 때. /game-plan, "기획서 써줘", "기획해줘".
 ---
 
 # 게임 기획서

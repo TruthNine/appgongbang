@@ -1,11 +1,11 @@
 ---
 name: game-launch
-description: game-project.md가 있는 모바일 게임 프로젝트에서 스토어 출시 전(Google Play 우선, iOS는 칸만) 빠진 것을 찾아 됨 · 안 됨 · 모름 표로 보여 줄 때. 스토어 정보 · 개인정보 · 데이터 보안 · 광고/결제 SDK · 대상 API · 서명/AAB · 버전 코드 · 크래시 수집 · 성능 · 치명 버그를 본다. /game-launch [android|ios|전체], "출시 점검해줘", "스토어 올리기 전에 뭐 빠졌어?", "런칭 체크리스트". 제출 · 콘솔 조작 · SDK 연동은 하지 않는다. slime-life는 game-project.md 대신 CLAUDE.md · docs/를 읽는다.
+description: game-project.md가 있는 모바일 게임 프로젝트에서 스토어 출시 전(Google Play 우선, iOS는 칸만) 빠진 것을 찾아 됨 · 안 됨 · 모름 표로 보여 줄 때. 스토어 정보 · 개인정보 · 데이터 보안 · 광고/결제 SDK · 대상 API · 서명/AAB · 버전 코드 · 크래시 수집 · 성능 · 치명 버그를 본다. /game-launch [android|ios|전체], "출시 점검해줘", "스토어 올리기 전에 뭐 빠졌어?", "런칭 체크리스트". 제출 · 콘솔 조작 · SDK 연동은 하지 않는다.
 ---
 
 # 출시 전 점검
 
-먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터(slime-life는 `CLAUDE.md`, `docs/`를 대신 읽는다). 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **점검과 안내만 한다** — 스토어 제출, Play Console · App Store Connect 조작, SDK 설치 · 연동, PlayerSettings 수정, 빌드는 하지 않는다. 열린 Unity 편집기는 건드리지 않고 파일만 읽는다.
+먼저 `game-project.md`를 읽는다. 없으면 `/game-setup`부터. 칸이 `미정`이면 필요할 때 물어 파일에 채운다. 안내 · 결과는 전부 한국어. **점검과 안내만 한다** — 스토어 제출, Play Console · App Store Connect 조작, SDK 설치 · 연동, PlayerSettings 수정, 빌드는 하지 않는다. 열린 Unity 편집기는 건드리지 않고 파일만 읽는다.
 
 ## 1. 범위
 인자로 정한다. 없으면 `android`(Google Play). `ios`는 아래 표의 iOS 줄만 `모름`/`해당 없음`으로 채운다.
@@ -55,7 +55,7 @@ description: game-project.md가 있는 모바일 게임 프로젝트에서 스�
 판정: 5 · 6 · 9 · 10 · 14 중 하나라도 `안 됨`이면 **막힘**, 그 밖의 `안 됨`만 있으면 **준비 중**, `모름`이 절반 넘으면 **판정 불가**, 전부 `됨`이면 **제출 가능**(제출은 사용자가 한다).
 
 ## 5. 저장 · 마무리
-`<전체 리뷰>/<YYYY-MM-DD>/출시점검.md`(slime-life는 `Review/launch/<YYYY-MM-DD>.md`). 같은 이름이 있으면 `출시점검-2.md`. 칸이 없거나 `미정`이면 문서 폴더의 리뷰 폴더 아래 날짜 폴더를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
+`<전체 리뷰>/<YYYY-MM-DD>/출시점검.md`. 같은 이름이 있으면 `출시점검-2.md`. 칸이 없거나 `미정`이면 문서 폴더의 리뷰 폴더 아래 날짜 폴더를 추천안으로 물어 칸을 채운다. 커밋하지 않는다.
 막는 것만 보여 주고 AskUserQuestion: 막는 것부터 고치기 / 저장만 / 여기서 끝.
 - 고치기: 설정 · 코드 변경은 `/game-plan` → 구현 → `/game-feature-review`, 성능은 `/game-perf`, 버그는 `/game-bug`. 스토어 · 광고 · 결제 실연동은 사용자가 시킬 때만.
 

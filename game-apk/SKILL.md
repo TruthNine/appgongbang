@@ -1,6 +1,6 @@
 ---
 name: game-apk
-description: game-project.md가 있는 게임 프로젝트의 Android 빌드를 폰에서 볼 때. /game-apk, "APK 빌드해줘", "폰에서 봐"라고 할 때, 또는 작업을 기본 브랜치에 병합한 뒤(사용자 규칙: 병합하면 최신 APK를 빌드해 폰에 설치). 여러 세션이 동시에 끝나면 한 번만. slime-life에서는 slime-apk를 쓴다.
+description: game-project.md가 있는 게임 프로젝트의 Android 빌드를 폰에서 볼 때. /game-apk, "APK 빌드해줘", "폰에서 봐"라고 할 때, 또는 작업을 기본 브랜치에 병합한 뒤(사용자 규칙: 병합하면 최신 APK를 빌드해 폰에 설치). 여러 세션이 동시에 끝나면 한 번만.
 ---
 
 # 게임 APK 빌드 · 설치

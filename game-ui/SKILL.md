@@ -1,6 +1,6 @@
 ---
 name: game-ui
-description: game-project.md가 있는 게임 프로젝트에서 화면 · 창 UI를 시안대로 만들거나 고칠 때. /game-ui <화면>, "이 화면 시안대로", "UI 고쳐줘", "디자인 맞춰줘". slime-life에서는 slime-ui를 쓴다.
+description: game-project.md가 있는 게임 프로젝트에서 화면 · 창 UI를 시안대로 만들거나 고칠 때. /game-ui <화면>, "이 화면 시안대로", "UI 고쳐줘", "디자인 맞춰줘".
 ---
 
 # 게임 UI 작업
