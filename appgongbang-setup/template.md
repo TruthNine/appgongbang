@@ -77,15 +77,15 @@
 - 캐릭터 등록 위치: 미정   ← 코드 · 표 · 관련 테스트
 
 ## UI
-- 기준 문서: docs/UI-STYLE.md   ← 파일이 없으면 /appgongbang-ui-style이 만든다
+- 기준 문서: docs/UI-STYLE.md   ← 파일이 없으면 /appgongbang-ui 방향이 만든다
 - 기준 그림: 미정
 - 기준 크기: 미정   ← 1920×1080 가로 등
 - 시안 폴더: docs/ui/mockups/
 - UI 검토 기록: docs/reviews/ui/
 - 시안 명령: 「그림 명령」과 같음   ← `없음`이면 사람이 시안을 넣거나 기준 문서로만 본다
 - 화면 찍기 명령: 미정
-- 누른 채 찍기: 미정   ← 켜진 버튼을 모두 누른 채 <이름>_press.png와 buttons.txt를 내는 방법(appgongbang-screen-review), `없음`이면 눌림은 코드로만 본다
-- 화면 짝: 미정   ← 캡처 이름 · 시안 · 결과 이름 표 파일(appgongbang-screen-review --pairs)
+- 누른 채 찍기: 미정   ← 켜진 버튼을 모두 누른 채 <이름>_press.png와 buttons.txt를 내는 방법(appgongbang-ui 화면리뷰), `없음`이면 눌림은 코드로만 본다
+- 화면 짝: 미정   ← 캡처 이름 · 시안 · 결과 이름 표 파일(appgongbang-ui 화면리뷰 --pairs)
 - 기준선 스크립트: 없음   ← 시안 · 캡처에 같은 칸을 그리는 스크립트가 있으면 경로
 - 공용 부품 위치: 미정
 - 글자 · 여백 규칙: 미정

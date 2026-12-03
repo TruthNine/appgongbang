@@ -1,7 +1,7 @@
 # Third-party notices
 
 ## Claude-Code-Game-Studios
-`appgongbang-balance-check`, `appgongbang-bug`, `appgongbang-cut`, `appgongbang-launch`, `appgongbang-localize`, `appgongbang-patch-notes`, `appgongbang-perf`, `appgongbang-playtest-report`, `appgongbang-regression`, `appgongbang`는 https://github.com/Donchitos/Claude-Code-Game-Studios 를 일부 참고했다.
+`appgongbang-review 밸런스`, `appgongbang-qa 버그`, `appgongbang-plan 범위`, `appgongbang-launch 출시점검`, `appgongbang-launch 현지화`, `appgongbang-launch 패치노트`, `appgongbang-perf 성능`, `appgongbang-qa 플레이테스트`, `appgongbang-qa 회귀`, `appgongbang`는 https://github.com/Donchitos/Claude-Code-Game-Studios 를 일부 참고했다.
 
 MIT License — Copyright (c) 2026 Donchitos
 
