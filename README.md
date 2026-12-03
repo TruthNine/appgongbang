@@ -39,11 +39,13 @@ Claude: 지금은 「3 검토」 단계예요. 커밋 안 한 기능이 있어�
 
 ## 설치
 
+### 1. 받기 · 연결 (1분)
+
 윈도 (PowerShell):
 
 ```powershell
-git clone https://github.com/TruthNine/appgongbang.git $HOME\appgongbang
-powershell -ExecutionPolicy Bypass -File $HOME\appgongbang\install.ps1
+git clone https://github.com/TruthNine/appgongbang.git "$HOME\appgongbang"
+powershell -ExecutionPolicy Bypass -File "$HOME\appgongbang\install.ps1"
 ```
 
 맥 · 리눅스:
@@ -53,9 +55,23 @@ git clone https://github.com/TruthNine/appgongbang.git ~/appgongbang
 bash ~/appgongbang/install.sh
 ```
 
-설치 스크립트는 `~/.claude/skills/`(와 `~/.agents/skills/`)에 `appgongbang-*` 폴더마다 이 저장소를 가리키는 링크를 만든다. 그래서 `git pull` 한 번이면 모든 프로젝트에 새 버전이 들어간다. 같은 이름의 **실제 폴더**가 이미 있으면 덮지 않고 알려 준다.
+설치 스크립트는 `~/.claude/skills/`(와 `~/.agents/skills/`)에 스킬 폴더마다 이 저장소를 가리키는 링크를 만든다(윈도는 정션, 맥 · 리눅스는 심볼릭 링크). 같은 이름의 **실제 폴더**가 이미 있으면 덮지 않고 알려 준다.
 
-Claude Code를 다시 켜면 `/game-` 로 시작하는 명령이 보인다.
+### 2. 확인
+
+Claude Code를 다시 켜고 `/appgongbang`을 쳐 본다. `/appgongbang`과 `/appgongbang-setup` … 31개가 보이면 끝.
+
+### 업데이트
+
+```bash
+cd ~/appgongbang && git pull
+```
+
+링크로 연결돼 있어 다시 설치할 필요 없다. 새 스킬이 추가된 경우에만 설치 스크립트를 한 번 더 돌린다.
+
+### 지우기
+
+`~/.claude/skills/`와 `~/.agents/skills/`에서 `appgongbang`으로 시작하는 링크를 지우고, 받은 `appgongbang` 폴더를 지운다.
 
 ## 5분 시작
 
@@ -88,7 +104,7 @@ Claude Code를 다시 켜면 `/game-` 로 시작하는 명령이 보인다.
 | 단계 | 스킬 | 이럴 때 | 예시 말 |
 |---|---|---|---|
 | 입구 | `appgongbang` | 뭘 할지 모를 때 | 「다음 뭐 하지?」 |
-| 0 준비 | `appgongbang-setup` | 프로젝트에 처음 쓸 때 | 「게임 스킬 설정해줘」 |
+| 0 준비 | `appgongbang-setup` | 프로젝트에 처음 쓸 때 | 「앱공방 설정해줘」 |
 | 1 기획 | `appgongbang-plan` | 기능 · 이벤트 기획서 | 「기획서 써줘」 |
 | | `appgongbang-cut` | 범위가 늘어 덜어낼 때 · 출시일 | 「뭘 빼야 해?」 |
 | | `appgongbang-bm` | 광고 · 결제 수익 모델 · 결제 정책 | 「광고 너무 많아?」 |
@@ -144,14 +160,8 @@ Claude Code를 다시 켜면 `/game-` 로 시작하는 명령이 보인다.
 **스킬이 내 코드를 마음대로 고치나요?**
 리뷰 · 점검 스킬(`*-review`, `balance-check`, `perf`, `launch`, `save` 등)은 찾고 보고만 한다. 고칠 것은 사용자가 고른 것만 고친다. 스토어 콘솔 조작 · 제출 · SDK 연동은 어떤 스킬도 하지 않는다.
 
-**`/appgongbang`가 안 보여요.**
+**`/appgongbang`이 안 보여요.**
 설치 뒤 Claude Code를 다시 켠다. 그래도 없으면 `~/.claude/skills/appgongbang/SKILL.md`가 있는지 확인한다.
-
-**업데이트는?**
-클론한 폴더에서 `git pull`. 링크로 연결돼 있어 다시 설치할 필요 없다.
-
-**지우려면?**
-`~/.claude/skills/`와 `~/.agents/skills/`의 `appgongbang-*` 링크를 지우고 클론한 폴더를 지운다.
 
 ## 기여
 
