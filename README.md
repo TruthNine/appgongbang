@@ -42,8 +42,8 @@ Claude: 지금은 「3 검토」 단계예요. 커밋 안 한 기능이 있어�
 윈도 (PowerShell):
 
 ```powershell
-git clone https://github.com/TruthNine/appgongbang.git $HOME\game-skills
-powershell -ExecutionPolicy Bypass -File $HOME\game-skills\install.ps1
+git clone https://github.com/TruthNine/appgongbang.git $HOME\appgongbang
+powershell -ExecutionPolicy Bypass -File $HOME\appgongbang\install.ps1
 ```
 
 맥 · 리눅스:
