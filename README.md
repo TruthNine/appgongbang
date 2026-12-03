@@ -1,34 +1,49 @@
 # 혼자 게임 공방
 
-혼자 모바일 게임을 만들어 스토어에 내는 사람을 위한 한국어 Claude Code 스킬 31개.
+혼자 모바일 게임을 만들어 스토어에 내는 사람을 위한 **한국어 [Claude Code](https://claude.com/claude-code) 스킬 31개**.
 기획 → 제작 → 검토 → 출시 → 운영까지, 입구 하나(`/game-studio`)와 설정 파일 하나(`game-project.md`)로 쓴다.
 
-- **한국어로 말하고 한국어로 답한다** — 「밸런스 봐줘」, 「폰에서 봐」처럼 말하면 된다.
+```
+나: /game-studio
+Claude: 지금은 「3 검토」 단계예요. 커밋 안 한 기능이 있어서 /game-feature-review를 추천해요.
+        다른 후보: /game-playtest-report (어제 폰 테스트 메모가 정리 안 됐어요)
+```
+
+## 왜 이걸 쓰나
+
+- **한국어로 말하면 된다** — 「밸런스 봐줘」, 「폰에서 봐」, 「출시 전에 뭐 빠졌어?」처럼.
 - **혼자 하는 사람 크기** — 역할 수십 개 대신, 지금 단계를 보고 다음 할 일 하나만 골라 준다.
 - **모바일 출시에 맞춤** — 폰 성능 · APK 용량 · 스토어 자료 · 확률 공개 · 청약철회 · App Store 거절 대응까지.
 - **실제로 출시하며 다듬었다** — 직접 Google Play · App Store에 낸 게임들에서 걸린 것을 규칙으로 남겼다.
 - **엔진을 가리지 않는다** — Unity 중심이지만 Godot · Unreal도 `game-project.md` 칸만 바꿔 쓴다.
+- **함부로 고치지 않는다** — 리뷰 · 점검 스킬은 찾고 보고만 하고, 고칠 것은 사용자가 고른다.
 
-[Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)에서 일부 아이디어를 얻었다(`THIRD_PARTY_NOTICES.md`).
+## 필요한 것
 
-## 스킬 목록 (단계별)
+**필수**
+- [Claude Code](https://claude.com/claude-code)
+- `git` — 작업 기록 · 머지
 
-| 단계 | 스킬 |
-|---|---|
-| 0 준비 | `game-setup` |
-| 1 기획 | `game-plan`, `game-cut`, `game-bm`, `game-analytics` |
-| 2 제작 | `game-ui-style`, `game-ui-kit`, `game-ui`, `game-new-character`, `game-feel`, `game-dialogue` |
-| 3 검토 | `game-feature-review`, `game-ui-review`, `game-balance-check`, `game-playtest-report`, `game-full-review`, `game-screen-review`, `game-perf`, `game-image-opt`, `game-bug`, `game-regression`, `game-onboarding`, `game-save` |
-| 4 출시 | `game-ship`, `game-done`, `game-apk`, `game-launch`, `game-patch-notes`, `game-localize`, `game-store-assets` |
-| 입구 | `game-studio` |
+**스킬에 따라 필요** (없으면 그 단계만 건너뛰거나 사람이 하도록 안내한다)
 
-## 설치 (새 PC)
+| 도구 | 쓰는 스킬 | 없으면 |
+|---|---|---|
+| [GitHub CLI](https://cli.github.com) `gh` | `game-ship`, `game-done` (PR 방식일 때) | `--no-ff` 로컬 머지로 |
+| Android `adb` + 폰 | `game-apk`, `game-perf`, `game-onboarding`, `game-store-assets`, `game-image-opt` | 편집기 · 파일로만 점검 |
+| Python 3 + `pip install pillow numpy scipy` | `game-ui`, `game-ui-kit`, `game-screen-review` | 기준선 · 시트 자르기 · 비교 그림 없이 진행 |
+| 그림 생성 도구 (예: `codex` CLI, 다른 그림 스킬) | `game-ui-kit`, `game-ui-style`, `game-new-character` | 「그림 명령: 없음」 → 사람이 그린 파일을 받아 씀 |
 
-윈도:
+**함께 쓰면 좋은 스킬** (선택 — 스킬 안에서 「여기서부터는 이 스킬로」라고 넘긴다)
+- `humanize-korean` — 대사 · 문구 윤문 (`game-dialogue`)
+- Unity 공식 플러그인 `unity:implement-in-app-purchases`, `unity:levelplay-unity-integration`, `unity:localization`, `unity:manage-sprite-atlas` — 결제 · 광고 · 현지화 · 아틀라스 실제 연동
+
+## 설치
+
+윈도 (PowerShell):
 
 ```powershell
-git clone https://github.com/Kwonkuhwan/game-skills.git D:\game-skills
-powershell -ExecutionPolicy Bypass -File D:\game-skills\install.ps1
+git clone https://github.com/Kwonkuhwan/game-skills.git $HOME\game-skills
+powershell -ExecutionPolicy Bypass -File $HOME\game-skills\install.ps1
 ```
 
 맥 · 리눅스:
@@ -38,28 +53,100 @@ git clone https://github.com/Kwonkuhwan/game-skills.git ~/game-skills
 bash ~/game-skills/install.sh
 ```
 
-맥에서는 파이썬이 `python3`이다. 프로젝트마다 `game-project.md`의 「파이썬」 칸에 `python3`을 적으면 스킬이 그 명령을 쓴다. Unity 경로도 「테스트」 · 「빌드」 칸에 맥 경로(`/Applications/Unity/Hub/Editor/<버전>/Unity.app/Contents/MacOS/Unity`)로 적는다.
+설치 스크립트는 `~/.claude/skills/`(와 `~/.agents/skills/`)에 `game-*` 폴더마다 이 저장소를 가리키는 링크를 만든다. 그래서 `git pull` 한 번이면 모든 프로젝트에 새 버전이 들어간다. 같은 이름의 **실제 폴더**가 이미 있으면 덮지 않고 알려 준다.
 
-`install.ps1`(윈도 정션) · `install.sh`(맥 · 리눅스 심볼릭 링크)는 `~/.claude/skills/`와 `~/.agents/skills/`에 `game-*` 폴더마다 이 저장소를 가리키는 링크를 만든다. 같은 이름의 링크는 새로 바꾸고, 실제 폴더가 있으면 건드리지 않고 알린다.
+Claude Code를 다시 켜면 `/game-` 로 시작하는 명령이 보인다.
 
-## 작업 규칙
+## 5분 시작
 
-1. 고칠 때는 브랜치를 만든다: `git switch -c <작업이름>`
-2. 커밋 메시지는 한국어로.
-3. 합치기: `git switch master` → `git merge --no-ff <작업이름> -m "Merge: 한국어 제목"`
-4. `git push` 뒤 브랜치 삭제: `git branch -d <작업이름>`
+1. 게임 프로젝트 폴더에서 Claude Code를 켠다.
+2. `/game-setup` — 엔진 · 테스트 · 빌드 명령을 찾아 저장소 루트에 `game-project.md`를 만든다. 모르는 칸은 `미정`으로 두면 나중에 필요할 때 묻는다.
+3. `/game-studio` — 지금 단계를 보고 다음 스킬 하나를 골라 준다.
 
-스킬 파일은 정션으로 바로 읽히므로 저장소에서 고치면 모든 프로젝트에 곧바로 반영된다.
+이후로는 스킬 이름을 몰라도 된다. 「다음 뭐 하지?」라고 물으면 `/game-studio`가 골라 준다.
 
-## 주의
+### `game-project.md`란?
 
-- `game-feel`은 `gamedev-skills/awesome-gamedev-agent-skills`에서 설치한 것을 고쳐 쓴다. `~/.agents/.skill-lock.json`에 그 출처로 적혀 있어, `skills update` 같은 명령을 돌리면 원본으로 덮일 수 있다. 업데이트 전에 커밋해 둘 것.
+프로젝트마다 하나 두는 설정 파일. 모든 `game-*` 스킬이 먼저 이 파일을 읽는다.
 
-## 출처
+```markdown
+## 명령
+- 엔진: Unity 6000.0
+- 테스트(전체): "<Unity>" -batchmode -runTests -testPlatform EditMode ...
+- 앱 id: com.example.mygame
+## 게임 원칙 (리뷰어에게 그대로 준다)
+- 과금: 광고, 인앱
+- 하지 않는 것: 강제 광고, 확률 숨기기
+- 재미 기준: 첫 뽑기에서 희귀 캐릭터가 나올 때
+```
 
-- 새로 만든 10개(`game-balance-check`, `game-bug`, `game-cut`, `game-launch`, `game-localize`, `game-patch-notes`, `game-perf`, `game-playtest-report`, `game-regression`, `game-studio`)는 [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)(MIT)를 일부 참고했다.
-- `game-feel`: [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+- `없음` = 이 게임엔 안 쓴다(그 단계를 건너뜀) / `미정` = 아직 모른다(필요할 때 묻고 채움).
+- 전체 틀은 [`game-setup/template.md`](game-setup/template.md).
 
-## 라이선스
+## 스킬 목록
 
-MIT(`LICENSE`). 단 `game-feel`은 원본의 Apache-2.0(`game-feel/LICENSE`)을 따르며, 원본을 고쳐 썼다(한국어 트리거 · 안내 추가).
+| 단계 | 스킬 | 이럴 때 | 예시 말 |
+|---|---|---|---|
+| 입구 | `game-studio` | 뭘 할지 모를 때 | 「다음 뭐 하지?」 |
+| 0 준비 | `game-setup` | 프로젝트에 처음 쓸 때 | 「게임 스킬 설정해줘」 |
+| 1 기획 | `game-plan` | 기능 · 이벤트 기획서 | 「기획서 써줘」 |
+| | `game-cut` | 범위가 늘어 덜어낼 때 · 출시일 | 「뭘 빼야 해?」 |
+| | `game-bm` | 광고 · 결제 수익 모델 · 결제 정책 | 「광고 너무 많아?」 |
+| | `game-analytics` | 출시 뒤 볼 분석 이벤트 설계 | 「어디서 이탈해?」 |
+| 2 제작 | `game-ui-style` | UI 방향 잡기 · 전면 개편 | 「UI가 싸 보여」 |
+| | `game-ui-kit` | 공용 버튼 · 아이콘 · 부품 | 「UI 키트 만들어줘」 |
+| | `game-ui` | 화면을 시안대로 만들기 | 「이 화면 시안대로」 |
+| | `game-new-character` | 새 캐릭터 · 옷 · 적 | 「새 캐릭터 만들자」 |
+| | `game-feel` | 타격감 · 손맛 | 「쫀득하게」 |
+| | `game-dialogue` | 대사 말투 점검 · 새 대사 | 「캐릭터가 다 똑같이 말해」 |
+| 3 검토 | `game-feature-review` | 기능 하나 머지 전 리뷰 | 「이 기능 리뷰해줘」 |
+| | `game-ui-review` | 화면 고칠 때마다 디자이너 검토 | 「디자인 몇 점이야」 |
+| | `game-screen-review` | 실제 화면 구석구석 · 버튼 반응 | 「게임 화면 리뷰해줘」 |
+| | `game-full-review` | 게임 전체를 여러 분야로 | 「게임 전체 리뷰 돌려줘」 |
+| | `game-balance-check` | 수치 · 경제 · 성장 곡선 | 「밸런스 봐줘」 |
+| | `game-playtest-report` | 폰으로 해 본 메모 정리 | 「폰으로 해 봤는데」 |
+| | `game-onboarding` | 처음 하는 사람의 첫 5분 | 「튜토리얼 점검」 |
+| | `game-perf` | 폰 성능 · 메모리 · APK 용량 | 「발열 심해」 |
+| | `game-image-opt` | 그림 압축 · 크기 · 아틀라스 | 「APK에서 그림이 왜 커?」 |
+| | `game-bug` | 버그 적기 · 모아 우선순위 | 「버그 정리해줘」 |
+| | `game-regression` | 고친 버그를 테스트로 지키기 | 「고친 버그 테스트 있어?」 |
+| | `game-save` | 업데이트 뒤 세이브 호환 | 「업데이트하면 세이브 날아가?」 |
+| 4 출시 | `game-ship` | 테스트 → 커밋 → 머지 | 「올려줘」 |
+| | `game-done` | 끝낸 작업 정리 | 「완료 정리해줘」 |
+| | `game-apk` | 폰에 APK 설치 | 「폰에서 봐」 |
+| | `game-launch` | 스토어 출시 전 점검표 | 「출시 전에 뭐 빠졌어?」 |
+| | `game-store-assets` | 스크린숏 · 설명 문구 기획 | 「스토어 설명 써줘」 |
+| | `game-patch-notes` | 업데이트 문구 | 「패치 노트 써줘」 |
+| | `game-localize` | 다른 언어판 문구 · 번역표 | 「영어판 준비」 |
+
+한 기능의 보통 흐름: `plan` → 만들기(`ui` · `new-character` · `feel`) → `feature-review` → `ship` → `done` → `apk` → 폰으로 해 보고 `playtest-report`.
+
+## 자주 묻는 것
+
+**Unity가 아니어도 되나요?**
+네. `game-project.md`의 「엔진」 · 「테스트」 · 「빌드」 칸에 그 엔진 명령을 적으면 된다. Godot 예시는 틀에 들어 있다. 다만 그림 설정 · 메모리 점검 같은 일부 안내는 Unity 기준이 더 자세하다.
+
+**PC · 콘솔 게임에도 쓰나요?**
+기획 · 리뷰 · 밸런스 · 버그 · 세이브 스킬은 그대로 쓴다. `game-apk` · `game-perf` · `game-launch` · `game-store-assets`는 모바일 스토어 기준이다.
+
+**스킬이 내 코드를 마음대로 고치나요?**
+리뷰 · 점검 스킬(`*-review`, `balance-check`, `perf`, `launch`, `save` 등)은 찾고 보고만 한다. 고칠 것은 사용자가 고른 것만 고친다. 스토어 콘솔 조작 · 제출 · SDK 연동은 어떤 스킬도 하지 않는다.
+
+**`/game-studio`가 안 보여요.**
+설치 뒤 Claude Code를 다시 켠다. 그래도 없으면 `~/.claude/skills/game-studio/SKILL.md`가 있는지 확인한다.
+
+**업데이트는?**
+클론한 폴더에서 `git pull`. 링크로 연결돼 있어 다시 설치할 필요 없다.
+
+**지우려면?**
+`~/.claude/skills/`와 `~/.agents/skills/`의 `game-*` 링크를 지우고 클론한 폴더를 지운다.
+
+## 기여
+
+버그 · 제안은 Issue로. 고친 것을 보내려면 [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 라이선스 · 출처
+
+- MIT — [`LICENSE`](LICENSE).
+- `game-feel`은 [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)를 고쳐 쓴 것으로 Apache-2.0([`game-feel/LICENSE`](game-feel/LICENSE))을 따른다.
+- 일부 스킬은 [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)(MIT)에서 아이디어를 얻었다. 자세한 것은 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
